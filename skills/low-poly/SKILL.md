@@ -2,7 +2,7 @@
 name: low-poly 
 description: >-
   Makes a PS1/N64-era low-poly 3D animation for a reel.
-  ---
+---
 
 # /low-poly
 
